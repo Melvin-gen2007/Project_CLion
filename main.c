@@ -5,6 +5,6 @@ void sapaDunia () {
 }
 int main() {
     printf("Ini adalah proyek konsol saya.\n");
-    sapaDunia(); // Memanggil fungsi baru
+    sapaDunia(); // Memanggil fungsi
     return 0;
 }
