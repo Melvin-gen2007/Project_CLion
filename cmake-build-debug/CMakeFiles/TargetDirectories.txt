@@ -1,0 +1,3 @@
+C:/ProyekKonsolGit/cmake-build-debug/CMakeFiles/ProyekKonsolGit.dir
+C:/ProyekKonsolGit/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/ProyekKonsolGit/cmake-build-debug/CMakeFiles/rebuild_cache.dir
